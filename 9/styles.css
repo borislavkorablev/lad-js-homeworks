@@ -1,0 +1,83 @@
+@import url('./reset.css');
+
+.body {
+    display: flex;
+    padding-block-start: 10rem;
+    justify-content: center;
+    background-color: beige;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.title {
+    color: hsl(0, 88%, 22%);
+    font-weight: bold;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.input-container {
+    display: flex;
+    flex-direction: row;
+    gap: 0.25rem;
+}
+
+#task {
+    padding-block: 0.5rem;
+    padding-inline: 0.5rem;
+    color: hsl(0, 1%, 19%);
+    background-color: beige;
+    border: 1px solid darkgray;
+    border-radius: 1rem;
+
+    &::placeholder {
+        color: darkgray;
+        opacity: 1; 
+    }
+
+    &:focus {
+        outline: none;
+        border: 1px solid dimgray;
+    }
+}
+
+#addTask {
+    padding-block: 0.5rem;
+    padding-inline: 2rem;
+    font-weight: bold;
+    color: hsl(0, 88%, 22%);
+    border: 1px solid hsl(0, 88%, 22%);
+    border-radius: 1rem;
+    transition: all ease-in-out 0.2s;
+
+    &:hover {
+        font-weight: bold;
+        color: white;
+        background-color: hsl(0, 88%, 22%);
+    }
+
+    &:active {
+        font-weight: bold;
+        color: white;
+        background-color: hsl(0, 97%, 14%);
+        border: 2px solid hsl(0, 97%, 14%);
+    }
+}
+
+#taskList li {
+    cursor: pointer;
+    color: hsl(0, 1%, 19%);
+    transition: all ease-in-out 0.1s;
+
+    &:hover {
+        color: hsl(0, 88%, 22%);
+    }
+}
